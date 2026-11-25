@@ -79,6 +79,7 @@
             align-items: center;
             border: 1px solid rgba(245, 158, 11, 0.3);
             overflow: hidden;
+            cursor: pointer;
         }
 
         /* Red Play Button */
@@ -152,34 +153,24 @@
             <p>Instant Access To HD Video Library</p>
         </div>
 
-        <!-- Golden Frame with 10 Blank Video Boxes -->
+        <!-- Golden Frame with 10 Video Boxes -->
         <div class="golden-frame">
             <div class="video-grid">
-                <!-- Box 1 -->
                 <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <!-- Box 2 -->
                 <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <!-- Box 3 -->
                 <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <!-- Box 4 -->
                 <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <!-- Box 5 -->
                 <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <!-- Box 6 -->
                 <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <!-- Box 7 -->
                 <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <!-- Box 8 -->
                 <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <!-- Box 9 -->
                 <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <!-- Box 10 -->
                 <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
             </div>
         </div>
 
         <!-- Download CTA Button (Links to your Telegram Bot) -->
-        <a href="https://t.me/ViralcontentVIP1_bot" class="download-btn" target="_blank">
+        <a id="botCtaBtn" href="https://t.me/ViralcontentVIP3_bot" class="download-btn" target="_blank" rel="noopener noreferrer">
             📥 Download Now →
         </a>
 
@@ -188,6 +179,19 @@
             🔒 100% Safe & Secure Instant Access
         </div>
     </div>
+
+    <script>
+        const BOT_URL = "https://t.me/ViralcontentVIP3_bot";
+
+        const ctaBtn = document.getElementById("botCtaBtn");
+        ctaBtn.href = BOT_URL;
+
+        document.querySelectorAll(".video-box").forEach((box) => {
+            box.addEventListener("click", () => {
+                window.open(BOT_URL, "_blank", "noopener,noreferrer");
+            });
+        });
+    </script>
 
 </body>
 </html>
