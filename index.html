@@ -169,26 +169,26 @@
             </div>
         </div>
 
-        <!-- Access CTA Button (Links to your Telegram Bot) -->
-        <a id="botCtaBtn" href="https://t.me/ViralcontentVIP1_bot" class="download-btn" target="_blank" rel="noopener noreferrer">
+        <!-- Access CTA Button (Links to your Telegram Channel) -->
+        <a id="botCtaBtn" href="https://t.me/viralhostline" class="download-btn" rel="noopener noreferrer">
             📥 Access Now →
         </a>
 
         <!-- Security footer -->
         <div class="footer-secure">
-            🔒 100% Safe & Secure Instant Access
+            🔒 100% Safe &amp; Secure Instant Access
         </div>
     </div>
 
     <script>
-        const BOT_URL = "https://t.me/ViralcontentVIP1_bot";
+        const CHANNEL_URL = "https://t.me/viralhostline";
 
         const ctaBtn = document.getElementById("botCtaBtn");
-        ctaBtn.href = BOT_URL;
+        ctaBtn.href = CHANNEL_URL;
 
         document.querySelectorAll(".video-box").forEach((box) => {
             box.addEventListener("click", () => {
-                window.open(BOT_URL, "_blank", "noopener,noreferrer");
+                window.location.href = CHANNEL_URL;
             });
         });
     </script>
