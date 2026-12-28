@@ -1,197 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>50,000+ Premium Video Bundle - VIP Access</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-
-        body {
-            background-color: #0b0f19;
-            color: #ffffff;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 15px;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 420px;
-            background: #131b2e;
-            border-radius: 20px;
-            padding: 16px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
-            border: 2px solid #f59e0b;
-        }
-
-        .header-section {
-            text-align: center;
-            margin-bottom: 15px;
-        }
-
-        .header-section h1 {
-            font-size: 22px;
-            font-weight: 800;
-            color: #fbbf24;
-            text-transform: uppercase;
-            line-height: 1.2;
-            margin-bottom: 5px;
-            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
-        }
-
-        .header-section p {
-            font-size: 12px;
-            color: #9ca3af;
-        }
-
-        /* Golden Glowing Frame for Video Grid */
-        .golden-frame {
-            border: 3px solid #f59e0b;
-            border-radius: 14px;
-            padding: 8px;
-            background: rgba(20, 15, 5, 0.6);
-            box-shadow: 0 0 15px rgba(245, 158, 11, 0.4);
-            margin-bottom: 15px;
-        }
-
-        /* 10 Boxes Grid Layout (2 columns x 5 rows) */
-        .video-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 8px;
-        }
-
-        .video-box {
-            background: #000000;
-            border-radius: 8px;
-            aspect-ratio: 16/9;
-            position: relative;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            border: 1px solid rgba(245, 158, 11, 0.3);
-            overflow: hidden;
-            cursor: pointer;
-        }
-
-        /* Red Play Button */
-        .play-btn {
-            width: 36px;
-            height: 36px;
-            background: #ff0000;
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            box-shadow: 0 2px 8px rgba(255, 0, 0, 0.6);
-        }
-
-        .play-btn::after {
-            content: '';
-            width: 0;
-            height: 0;
-            border-top: 7px solid transparent;
-            border-bottom: 7px solid transparent;
-            border-left: 12px solid #ffffff;
-            margin-left: 2px;
-        }
-
-        /* Bottom Playback Bar inside each box */
-        .playback-bar {
-            position: absolute;
-            bottom: 4px;
-            left: 6px;
-            right: 6px;
-            height: 3px;
-            background: rgba(255, 255, 255, 0.3);
-            border-radius: 2px;
-        }
-
-        .playback-progress {
-            width: 30%;
-            height: 100%;
-            background: #ff0000;
-            border-radius: 2px;
-        }
-
-        .download-btn {
-            display: block;
-            width: 100%;
-            background: linear-gradient(135deg, #2563eb, #1d4ed8);
-            color: white;
-            text-align: center;
-            padding: 14px;
-            border-radius: 12px;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 16px;
-            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
-            margin-bottom: 10px;
-        }
-
-        .footer-secure {
-            text-align: center;
-            font-size: 11px;
-            color: #9ca3af;
-        }
-    </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Creator Check-In</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0d0e16;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      padding: 20px 14px;
+    }
+    .card {
+      max-width: 420px;
+      width: 100%;
+      background: #171926;
+      border: 1px solid #282c42;
+      border-radius: 16px;
+      padding: 16px;
+      text-align: center;
+    }
+    img {
+      width: 100%;
+      border-radius: 12px;
+      display: block;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 22px;
+      margin: 0 0 8px;
+    }
+    p {
+      font-size: 14px;
+      color: #c5cbe0;
+      line-height: 1.5;
+      margin: 0 0 18px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      text-decoration: none;
+      background: #4f46e5;
+      color: #ffffff;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .btn:active { opacity: 0.9; }
+    .handle {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #9fa8da;
+    }
+    .foot {
+      margin-top: 14px;
+      font-size: 12px;
+      color: #8f96b2;
+    }
+    details {
+      margin-top: 10px;
+      text-align: left;
+      font-size: 12px;
+      color: #9fa8da;
+      background: #121420;
+      padding: 10px;
+      border-radius: 8px;
+    }
+    summary {
+      cursor: pointer;
+      text-align: center;
+      color: #b4bce0;
+    }
+  </style>
 </head>
 <body>
+  <main class="card">
+    <img src="Riya.png" alt="Creator Check-In" />
+    <h1>Which post went viral?</h1>
+    <p>Join our creator check-in community, share your highest views, and continue below to open the Telegram bot.</p>
+    <a class="btn" href="https://t.me/ViralcontentVIP1_bot" target="_blank" rel="noopener noreferrer">Open @ViralcontentVIP1_bot</a>
+    <div class="handle">@ViralcontentVIP1_bot</div>
 
-    <div class="container">
-        <!-- Header -->
-        <div class="header-section">
-            <h1>50,000+ Premium Video Bundle</h1>
-            <p>Instant Access To HD Video Library</p>
-        </div>
-
-        <!-- Golden Frame with 10 Video Boxes -->
-        <div class="golden-frame">
-            <div class="video-grid">
-                <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-                <div class="video-box"><div class="play-btn"></div><div class="playback-bar"><div class="playback-progress"></div></div></div>
-            </div>
-        </div>
-
-        <!-- Access CTA Button (Links to your Telegram Channel) -->
-        <a id="botCtaBtn" href="https://t.me/viralhostline" class="download-btn" rel="noopener noreferrer">
-            📥 Access Now →
-        </a>
-
-        <!-- Security footer -->
-        <div class="footer-secure">
-            🔒 100% Safe &amp; Secure Instant Access
-        </div>
+    <div class="foot">
+      <details>
+        <summary>Privacy Policy & Terms</summary>
+        <p style="margin:8px 0 0;font-size:12px;color:#9fa8da;">
+          This page provides information about our creator community and links to @ViralcontentVIP1_bot on Telegram. We do not collect or store personal data directly on this webpage. Clicking the button opens Telegram, where Telegram's own privacy policy applies.
+        </p>
+      </details>
     </div>
-
-    <script>
-        const CHANNEL_URL = "https://t.me/viralhostline";
-
-        const ctaBtn = document.getElementById("botCtaBtn");
-        ctaBtn.href = CHANNEL_URL;
-
-        document.querySelectorAll(".video-box").forEach((box) => {
-            box.addEventListener("click", () => {
-                window.location.href = CHANNEL_URL;
-            });
-        });
-    </script>
-
+  </main>
 </body>
 </html>
